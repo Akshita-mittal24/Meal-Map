@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right,#fff5f5,#ffe6e6);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.login-box{
+    background:white;
+    padding:40px;
+    border-radius:10px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+    width:300px;
+    text-align:center;
+}
+
+.login-box h2{
+    margin-bottom:20px;
+    color:rgb(54,5,5);
+}
+
+.login-box input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.login-box button{
+    width:100%;
+    padding:10px;
+    background:rgb(54,5,5);
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.login-box button:hover{
+    background:#7a0f0f;
+}
+
+.login-box a{
+    text-decoration:none;
+    color:rgb(54,5,5);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+
+<h2>Login</h2>
+
+<form>
+
+<input type="email" placeholder="Enter Email" required>
+
+<input type="password" placeholder="Enter Password" required>
+
+<button type="submit">Login</button>
+
+<p>Don't have an account?</p>
+<a href="foodsignin.html">Sign In</a>
+
+</form>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign Up - Meal Map</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right,#fff5f5,#ffe6e6);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.signup-box{
+    background:white;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+    width:320px;
+    text-align:center;
+}
+
+.signup-box h2{
+    margin-bottom:20px;
+    color:rgb(54,5,5);
+}
+
+.signup-box input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+.signup-box button{
+    width:100%;
+    padding:10px;
+    background:rgb(54,5,5);
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.signup-box button:hover{
+    background:#7a0f0f;
+}
+
+.signup-box a{
+    text-decoration:none;
+    color:rgb(54,5,5);
+    font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="signup-box">
+
+<h2>Create Account</h2>
+
+<input type="text" id="name" placeholder="Enter your name" required>
+
+<input type="email" id="email" placeholder="Enter your email" required>
+
+<input type="password" id="password" placeholder="Create password" required>
+
+<button onclick="signup()">Sign Up</button>
+
+<p>Already have an account?</p>
+<a href="foodlogin.html">Login</a>
+
+</div>
+
+</body>
+</html>

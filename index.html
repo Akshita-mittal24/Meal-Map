@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>meal map</title>
+    <link rel="stylesheet" href="foodic.css" />
+</head>
+
+<body>
+    
+    <navbar>
+        <div1>
+            <div id="one">
+                <img src="mealmap.png" height="80px" width="120px">
+                <h2 class="one">MEAL MAP</h2>
+            </div>
+            <div id="two">
+                <a href="#home" alt="home">home</a>
+                <!-- <a href="#about" alt="cart">About us</a> -->
+                 <a href="about.html">About us</a>
+                <a href="foodlogin.html" alt="login">login</a>
+                <a href="foodsignin.html" alt="signin">signup</a>
+            </div>
+            <div id="search">
+                <input type="text" value="" placeholder="Search food or restaurant" onchange="populate(this.value)">
+            </div>
+        </div1>
+    </navbar>
+    <div2>
+        
+        <diva>
+            <img src="cart.png" alt="cart" height="60px" width="60px"></img>
+            <!-- <a href="#" alt="cart">Cart</a> -->
+             <a href="#" onclick="openCart(); return false;">Cart</a>
+        </diva>
+        <diva>
+            <img src="menu3.png" alt="Menu" height="60px" width="60px"></img>
+            <!-- <a href="#" alt="cart">Menu</a> -->
+            <a href="#" onclick="showFilters(); return false;">Menu</a>
+        </diva>
+        <diva>
+            <img src="offer.png" alt="offers" height="60px" width="60px"></img>
+            <!-- <a href="#" alt="cart">Offers</a> -->
+             <a href="#" onclick="showOffers(); return false;">Offers</a>
+        </diva>
+        <diva>
+            <img src="location.png" alt="location" height="60px" width="60px"></img>
+            <!-- <a href="#" alt="cart">Location</a> -->
+             <a href="#" onclick="getLocation(); return false;">Location</a>
+        </diva>
+        
+    </div2>
+    <h4>Resturants near by you!!</h4>
+    <div id="home">
+    <div id="main">
+        
+        </div>
+    </div>
+        <section id="about">
+
+
+
+
+</section>
+<div id="menuPage" style="display:none; padding:30px;">
+    
+    <!-- <button onclick="goBack()">⬅ Back</button> -->
+     <span onclick="goBack()">✕</span>
+
+    <h1 id="resName"></h1>
+
+    <div id="menuContainer"></div>
+
+</div>
+<div id="filters">
+
+    <div class="filterHeader">
+        <h2>Explore Menu</h2>
+        <span onclick="closeFilters()">✕</span>
+    </div>
+
+  <div class="filterChips">
+
+    <button onclick="filterFood('Pizza')">🍕 Pizza</button>
+    <button onclick="filterFood('Burger')">🍔 Burger</button>
+    <button onclick="filterFood('Cake')">🎂 Cake</button>
+    <button onclick="filterFood('Chai')">☕ Chai</button>
+    <button onclick="filterFood('Dosa')">🥞 South</button>
+    <button onclick="filterFood('Biryani')">🍗 Biryani</button>
+    <button onclick="filterFood('Chicken')">🍖 Chicken</button>
+    <button onclick="filterFood('Momos')">🥟 Momos</button>
+    <button onclick="filterFood('Pasta')">🍝 Pasta</button>
+    <button onclick="filterFood('Roll')">🌯 Rolls</button>
+    <button onclick="filterFood('All')">✨ All</button>
+
+</div>
+
+</div>
+<div id="cartPage" style="display:none; padding:20px;">
+    
+    <span onclick="closeCart()">✕</span>
+
+    <h2>Your Cart 🛒</h2>
+
+    <div id="cartItems"></div>
+
+    <button id="orderBtn" onclick="placeOrder()">Place Order</button>
+
+</div>
+
+    <script src="food.js"></script>
+</body> 
+
+</html>
